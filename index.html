@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wake Merkur - Wakeboardový park v Praze. Přijďte si užít jízdu na wakeboard a vodní lyže na vodní nádrži Merkur.">
+    <title>Wake Merkur | Wakeboardový park Praha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-wave">🌊</span>
+                <span class="logo-text">Wake<span class="logo-accent">Merkur</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">O nás</a></li>
+                <li><a href="#webcam" class="nav-link">Webkamera</a></li>
+                <li><a href="#services" class="nav-link">Služby</a></li>
+                <li><a href="#pricing" class="nav-link">Ceník</a></li>
+                <li><a href="#contact" class="nav-link nav-link-cta">Přijeď k nám!</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video -->
+    <section id="hero" class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="images/hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-fallback">
+                <div class="hero-bubbles">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>☀️ Sezóna 2025 je tady!</span>
+            </div>
+            <h1 class="hero-title">
+                Zažij <span class="gradient-text">wakeboarding</span><br>
+                jako nikdy předtím
+            </h1>
+            <p class="hero-subtitle">Nejlepší wake park v Praze. Přijď si zajet, ať jsi začátečník nebo profík!</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">
+                    <span>Chci jet!</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-secondary">Zjistit více</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">200m</span>
+                    <span class="hero-stat-label">dráha</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">15+</span>
+                    <span class="hero-stat-label">let zkušeností</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">1000+</span>
+                    <span class="hero-stat-label">spokojených jezdců</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scrolluj dolů</span>
+            <div class="scroll-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C480,150 960,-20 1440,64 L1440,120 L0,120 Z" fill="currentColor"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-badge">🏄‍♂️ Kdo jsme</span>
+                    <h2 class="section-title">Wakeboarding pro každého</h2>
+                    <p class="about-text">Wake Merkur je moderní wakeboardový park na vodní nádrži Merkur v Praze. Ať už jsi úplný začátečník nebo zkušený jezdec, u nás si přijdeš na své!</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">✨</div>
+                            <div>
+                                <h4>Pro začátečníky</h4>
+                                <p>Zkušení instruktoři tě naučí základy</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🔥</div>
+                            <div>
+                                <h4>Pro pokročilé</h4>
+                                <p>Překážky pro všechny úrovně triků</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🎯</div>
+                            <div>
+                                <h4>Půjčovna vybavení</h4>
+                                <p>Kompletní vybavení k zapůjčení</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-card">
+                        <img src="images/about.jpg" alt="Wakeboarding na Wake Merkur" loading="lazy">
+                    </div>
+                    <div class="about-image-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Webcam & Weather Section -->
+    <section id="webcam" class="section webcam">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📹 Živě z parku</span>
+                <h2 class="section-title">Webkamera & Počasí</h2>
+                <p class="section-subtitle">Podívej se, jak to u nás právě vypadá</p>
+            </div>
+            <div class="webcam-grid">
+                <div class="webcam-card">
+                    <img src="images/webcam.jpg" alt="Pohled z webkamery Wake Merkur" loading="lazy">
+                    <div class="webcam-live-badge">
+                        <span class="live-dot"></span>
+                        LIVE
+                    </div>
+                </div>
+                <div class="weather-card">
+                    <div class="weather-header">
+                        <span class="weather-icon">☀️</span>
+                        <div class="weather-temp">
+                            <span class="temp-value">24°C</span>
+                            <span class="temp-label">Aktuální teplota</span>
+                        </div>
+                    </div>
+                    <div class="weather-details">
+                        <div class="weather-item">
+                            <span class="weather-item-icon">🌊</span>
+                            <span class="weather-item-label">Teplota vody</span>
+                            <span class="weather-item-value">22°C</span>
+                        </div>
+                        <div class="weather-item">
+                            <span class="weather-item-icon">💨</span>
+                            <span class="weather-item-label">Vítr</span>
+                            <span class="weather-item-value">5 km/h</span>
+                        </div>
+                        <div class="weather-item">
+                            <span class="weather-item-icon">💧</span>
+                            <span class="weather-item-label">Vlhkost</span>
+                            <span class="weather-item-value">65%</span>
+                        </div>
+                    </div>
+                    <div class="weather-status">
+                        <span class="status-dot status-open"></span>
+                        <span>Aktuálně otevřeno</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section id="hours" class="section hours">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">⏰ Otevírací doba</span>
+                <h2 class="section-title">Kdy nás najdeš na vodě?</h2>
+                <p class="section-subtitle">Těšíme se na tebe každý den v sezóně!</p>
+            </div>
+            <div class="hours-grid">
+                <div class="hours-card hours-card-summer">
+                    <div class="hours-card-header">
+                        <span class="hours-emoji">☀️</span>
+                        <h3>Hlavní sezóna</h3>
+                        <span class="hours-period-badge">Květen - Září</span>
+                    </div>
+                    <div class="hours-card-body">
+                        <div class="hours-row">
+                            <span class="hours-day">Pondělí - Pátek</span>
+                            <span class="hours-time">12:00 - 20:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Sobota - Neděle</span>
+                            <span class="hours-time">10:00 - 20:00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hours-card hours-card-off">
+                    <div class="hours-card-header">
+                        <span class="hours-emoji">🍂</span>
+                        <h3>Mimo sezónu</h3>
+                        <span class="hours-period-badge">Duben & Říjen</span>
+                    </div>
+                    <div class="hours-card-body">
+                        <div class="hours-row">
+                            <span class="hours-day">Pondělí - Pátek</span>
+                            <span class="hours-time">14:00 - 18:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Sobota - Neděle</span>
+                            <span class="hours-time">12:00 - 18:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hours-note">
+                <span class="hours-note-icon">💡</span>
+                <p>Otevírací doba se může měnit podle počasí. Sleduj náš <a href="https://instagram.com/wakemerkur" target="_blank">Instagram</a> pro aktuální info!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🎯 Služby</span>
+                <h2 class="section-title">Co všechno nabízíme?</h2>
+                <p class="section-subtitle">Od prvních kroků až po pokročilé triky</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" style="--card-color: #FF6B6B;">
+                    <div class="service-icon">🏕️</div>
+                    <h3>Wake Kemp</h3>
+                    <p>Letní tábory pro děti i dospělé. Nauč se wakeboarding za týden intenzivního tréninku s profesionály.</p>
+                    <a href="#contact" class="service-link">Zjistit více →</a>
+                </div>
+                <div class="service-card" style="--card-color: #4ECDC4;">
+                    <div class="service-icon">👨‍🏫</div>
+                    <h3>Soukromý trenér</h3>
+                    <p>Individuální lekce s osobním instruktorem. Rychlejší pokroky díky 1:1 přístupu a zpětné vazbě.</p>
+                    <a href="#contact" class="service-link">Rezervovat →</a>
+                </div>
+                <div class="service-card" style="--card-color: #A855F7;">
+                    <div class="service-icon">🎓</div>
+                    <h3>Školení & Kurzy</h3>
+                    <p>Základní i pokročilé kurzy wakeboardingu. Skupinové lekce pro začátečníky každou sobotu.</p>
+                    <a href="#contact" class="service-link">Přihlásit se →</a>
+                </div>
+                <div class="service-card" style="--card-color: #FF9F43;">
+                    <div class="service-icon">👥</div>
+                    <h3>Teambuilding</h3>
+                    <p>Firemní akce a teambuildingové programy. Stmelení týmu při adrenalinovém zážitku na vodě.</p>
+                    <a href="#contact" class="service-link">Poptat akci →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🎢 Překážky</span>
+                <h2 class="section-title">Co tě čeká na dráze?</h2>
+                <p class="section-subtitle">Překážky pro začátečníky i profíky</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" style="--card-color: #FF6B6B;">
+                    <div class="feature-card-icon">🚀</div>
+                    <h3>Kicker</h3>
+                    <p>Rampa pro skoky - od malých po velké!</p>
+                    <span class="feature-level">Všechny úrovně</span>
+                </div>
+                <div class="feature-card" style="--card-color: #4ECDC4;">
+                    <div class="feature-card-icon">⚡</div>
+                    <h3>Rail</h3>
+                    <p>Kovová tyč pro slidování a grindování</p>
+                    <span class="feature-level">Středně pokročilí</span>
+                </div>
+                <div class="feature-card" style="--card-color: #FFE66D;">
+                    <div class="feature-card-icon">🎯</div>
+                    <h3>Slider</h3>
+                    <p>Široká překážka ideální na první triky</p>
+                    <span class="feature-level">Začátečníci</span>
+                </div>
+                <div class="feature-card" style="--card-color: #95E1D3;">
+                    <div class="feature-card-icon">🎪</div>
+                    <h3>Fun Box</h3>
+                    <p>Kombinovaná překážka pro kreativitu</p>
+                    <span class="feature-level">Pokročilí</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💰 Ceník</span>
+                <h2 class="section-title">Vyber si svůj balíček</h2>
+                <p class="section-subtitle">Férové ceny pro každého</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-card-header">
+                        <span class="pricing-emoji">🎫</span>
+                        <h3>Jednorázovka</h3>
+                        <p>Ideální na vyzkoušení</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">150</span>
+                        <span class="price-currency">Kč</span>
+                    </div>
+                    <ul class="pricing-perks">
+                        <li><span class="perk-icon">✓</span> 1 jízda po dráze</li>
+                        <li><span class="perk-icon">✓</span> Perfektní na první zkušenost</li>
+                    </ul>
+                </div>
+                <div class="pricing-card pricing-card-featured">
+                    <div class="pricing-popular">🔥 Nejoblíbenější</div>
+                    <div class="pricing-card-header">
+                        <span class="pricing-emoji">⭐</span>
+                        <h3>Hodinovka</h3>
+                        <p>Pro pořádnou jízdu</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">400</span>
+                        <span class="price-currency">Kč</span>
+                    </div>
+                    <ul class="pricing-perks">
+                        <li><span class="perk-icon">✓</span> 60 minut neomezené jízdy</li>
+                        <li><span class="perk-icon">✓</span> Jeď kolikrát chceš</li>
+                        <li><span class="perk-icon">✓</span> Nejlepší poměr cena/výkon</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-card-header">
+                        <span class="pricing-emoji">🏆</span>
+                        <h3>Celý den</h3>
+                        <p>Pro skutečné nadšence</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-amount">800</span>
+                        <span class="price-currency">Kč</span>
+                    </div>
+                    <ul class="pricing-perks">
+                        <li><span class="perk-icon">✓</span> Celý den do zavíračky</li>
+                        <li><span class="perk-icon">✓</span> Neomezený počet jízd</li>
+                        <li><span class="perk-icon">✓</span> Maximální hodnota</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rental-section">
+                <h3>🎿 Půjčovna vybavení</h3>
+                <div class="rental-grid">
+                    <div class="rental-item">
+                        <span class="rental-icon">🏄</span>
+                        <span class="rental-name">Wakeboard</span>
+                        <span class="rental-price">100 Kč/hod</span>
+                    </div>
+                    <div class="rental-item">
+                        <span class="rental-icon">🦺</span>
+                        <span class="rental-name">Vesta</span>
+                        <span class="rental-price">50 Kč/hod</span>
+                    </div>
+                    <div class="rental-item">
+                        <span class="rental-icon">🩱</span>
+                        <span class="rental-name">Neopren</span>
+                        <span class="rental-price">100 Kč/hod</span>
+                    </div>
+                    <div class="rental-item">
+                        <span class="rental-icon">⛑️</span>
+                        <span class="rental-name">Helma</span>
+                        <span class="rental-price">50 Kč/hod</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section history">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📖 Historie</span>
+                <h2 class="section-title">Náš příběh</h2>
+                <p class="section-subtitle">Od malého snu k nejlepšímu wake parku v Praze</p>
+            </div>
+            <div class="history-content">
+                <div class="history-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2008</div>
+                        <div class="timeline-content">
+                            <h4>Začátek příběhu</h4>
+                            <p>Založení Wake Merkur jako prvního cable wake parku v Praze.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2012</div>
+                        <div class="timeline-content">
+                            <h4>Rozšíření areálu</h4>
+                            <p>Přidání nových překážek a vylepšení zázemí pro návštěvníky.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2018</div>
+                        <div class="timeline-content">
+                            <h4>Nová technologie</h4>
+                            <p>Instalace moderního dvousloupového vlečného systému.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2023</div>
+                        <div class="timeline-content">
+                            <h4>15 let úspěchů</h4>
+                            <p>Oslava 15. výročí a tisíce spokojených zákazníků.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📍 Kontakt</span>
+                <h2 class="section-title">Přijeď k nám!</h2>
+                <p class="section-subtitle">Těšíme se na tebe na vodě</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div class="contact-item-content">
+                                <h4>Kde nás najdeš</h4>
+                                <p>Vodní nádrž Merkur<br>Praha, Česká republika</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📞</div>
+                            <div class="contact-item-content">
+                                <h4>Zavolej nám</h4>
+                                <p><a href="tel:+420123456789">+420 123 456 789</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">✉️</div>
+                            <div class="contact-item-content">
+                                <h4>Napiš nám</h4>
+                                <p><a href="mailto:info@wakemerkur.cz">info@wakemerkur.cz</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-section">
+                        <h4>Sleduj nás na sítích</h4>
+                        <div class="social-links">
+                            <a href="https://facebook.com/wakemerkur" target="_blank" rel="noopener" class="social-link social-link-fb">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://instagram.com/wakemerkur" target="_blank" rel="noopener" class="social-link social-link-ig">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://twitter.com/wakemerkur" target="_blank" rel="noopener" class="social-link social-link-tw">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                                <span>Twitter</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2560.123456789!2d14.123456789!3d50.123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTDCsDA3JzI0LjQiTiAxNMKwMDcnMjQuNCJF!5e0!3m2!1scs!2scz!4v1234567890"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C480,150 960,-20 1440,64 L1440,0 L0,0 Z" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-wave">🌊</span>
+                    <span class="logo-text">Wake<span class="logo-accent">Merkur</span></span>
+                </div>
+                <p class="footer-tagline">Nejlepší wakeboarding v Praze</p>
+                <div class="footer-links">
+                    <a href="#about">O nás</a>
+                    <a href="#webcam">Webkamera</a>
+                    <a href="#services">Služby</a>
+                    <a href="#pricing">Ceník</a>
+                    <a href="#history">Historie</a>
+                    <a href="#contact">Kontakt</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://facebook.com/wakemerkur" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/wakemerkur" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com/wakemerkur" target="_blank" rel="noopener" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="footer-copy">© 2025 Wake Merkur. Všechna práva vyhrazena. Made with 💙</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
